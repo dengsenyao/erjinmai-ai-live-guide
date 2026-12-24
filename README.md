@@ -49,6 +49,6 @@
 
 ## 快速上手
 
-1. 访问官网 [https://erjinmai.com/](https://erjinmai.com/) 下载对应客户端（iPhone / 安卓 / Windows / Mac）；
+1. 访问官网 [https://erjinmai.com/?src=github](https://erjinmai.com/?src=github) 下载对应客户端（iPhone / 安卓 / Windows / Mac）；
 2. 手机号注册即享 30 分钟新用户体验直播时长（可体验内置音色、声音克隆与七种方言）；
-3. 逐屏真机操作截图与录屏见 [新手开播教程](https://erjinmai.com/kaibo/)，视频号接入见 [视频号直播 AI 讲解指南](https://erjinmai.com/shipinhao/)。
+3. 逐屏真机操作截图与录屏见 [新手开播教程](https://erjinmai.com/kaibo/)，视频号接入见 [视频号直播 AI 讲解指南](https://erjinmai.com/shipinhao/)，高频实操问答全集见 [AI 直播问答知识库](https://erjinmai.com/faq/)。
