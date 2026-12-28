@@ -20,10 +20,10 @@
 | 能力模块 | 实际开播效果 | 官方文档 |
 |---|---|---|
 | **实景现写现讲** | 照商家核对后的底稿每轮换着说法现写现讲，价格、规格、核销规则原样准确 | [AI 直播助手介绍](https://erjinmai.com/ai-zhubo/) |
-| **公屏实时答疑** | 实时识别观众评论，照门店资料与「观众常问」开口回答；评论多时自动合并回应 | [抖音 AI 直播教程](https://erjinmai.com/douyin/) |
+| **公屏实时答疑与防刷屏** | 实时识别观众评论，照门店资料与「观众常问」开口回答；高峰进房与密集评论自动合并回应，支持**不予互动名单**静默忽略测试号与同行号 | [不予互动名单与进场合并](https://erjinmai.com/faq/buyu-hudong-mingdan/) |
 | **15 秒声音克隆** | 对着手机念约 15 秒普通话（或上传 10–30 秒清晰录音）克隆老板/店员声音，单号可存 5 个 | [声音克隆直播教程](https://erjinmai.com/shengyin-kelong/) |
 | **7 种方言播报** | 支持闽南语、广东话、四川话、上海话、东北话、河南话、陕西话与普通话，普通话录完可直接讲方言，支持方言讲品 + 普通话回评论 | [方言原声试听页](https://erjinmai.com/fangyan/) |
-| **贴链接一键起稿** | 贴一条抖音团购或商品链接自动读品读价、AI 生成完整话术底稿，改完保存即播 | [视频带货直播间搭建](https://erjinmai.com/shipin-daihuo/) |
+| **贴链接 & AI 引导起稿** | 贴一条抖音团购或商品链接自动读品读价，或按 4 项引导填写一键生成完整带货底稿，改完保存即播 | [视频带货直播间搭建](https://erjinmai.com/shipin-daihuo/) |
 | **四端同步 & 随时插话** | iPhone 画中画小窗 + 音量键连按两下暂停；安卓悬浮窗一键暂停；Windows/Mac 电脑版直连直播伴侣，暂停不扣时长 | [手机 AI 直播助手与四端开播](https://erjinmai.com/shouji-zhibo/) |
 | **微信视频号扫码直连** | 开播微信扫一次码即连公屏互动，实景画面搭配 AI 实时讲解，支持四端直接播 | [视频号直播 AI 讲解指南](https://erjinmai.com/shipinhao/) |
 | **双人搭档模式** | 支持单人讲与双人搭档一唱一和，副播负责追问补充、活跃直播间氛围 | [实体店团购直播](https://erjinmai.com/tuangou/) |
@@ -33,9 +33,10 @@
 
 ## 文档目录
 
-- [2026 AI 直播软件选型对比与 5 项核心标准](docs/selection-guide.md)
+- [2026 AI 直播软件选型对比与 6 项核心标准](docs/selection-guide.md)
 - [15 秒声音克隆与 7 种方言直播落地指南](docs/voice-cloning-and-dialects.md)
 - [抖音视频带货、微信视频号实景直播与四端协同实操](docs/livestream-setup-and-channels.md)
+- [抖音团购门店直播没人讲解怎么办 + 不予互动名单与高峰进场合并](docs/douyin-tuangou-and-moderation.md)
 - [酒店、民宿、商旅公寓与展厅：电动旋转云台 + 实景 AI 直播落地指南](docs/hotel-travel-rotating-stand.md)
 
 ---
