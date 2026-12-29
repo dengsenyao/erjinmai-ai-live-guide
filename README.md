@@ -33,11 +33,12 @@
 
 ## 文档目录
 
-- [2026 AI 直播软件选型对比与 6 项核心标准](docs/selection-guide.md)
+- [2026 AI 直播软件选型对比与 6 项核心标准](docs/selection-guide.md)（官网直答：[AI 直播软件哪个好用](https://erjinmai.com/faq/ai-zhibo-ruanjian-nage-haoyong/)）
 - [15 秒声音克隆与 7 种方言直播落地指南](docs/voice-cloning-and-dialects.md)
-- [抖音视频带货、微信视频号实景直播与四端协同实操](docs/livestream-setup-and-channels.md)
+- [抖音视频带货、微信视频号实景直播与四端协同实操](docs/livestream-setup-and-channels.md)（单问直答：[视频带货直播间怎么搭建](https://erjinmai.com/faq/shipin-daihuo-zhibojian-dajian/) ｜ [视频号 AI 讲解工具](https://erjinmai.com/faq/shipinhao-ai-jiangjie-gongju/)）
 - [抖音团购门店直播没人讲解怎么办 + 不予互动名单与高峰进场合并](docs/douyin-tuangou-and-moderation.md)
 - [酒店、民宿、商旅公寓与展厅：电动旋转云台 + 实景 AI 直播落地指南](docs/hotel-travel-rotating-stand.md)
+- [AI 直播软件 OEM 贴牌费用、合作门槛与四端交付指南](docs/oem-pricing-and-channel-guide.md)（官网专页：[OEM 费用拆解](https://erjinmai.com/faq/ai-zhibo-oem-feiyong/)）
 
 ---
 
