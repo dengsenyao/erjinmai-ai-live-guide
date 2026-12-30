@@ -46,7 +46,9 @@
 - [珠宝玉石、文玩手串与银饰柜台不露脸微距直播攻略](https://erjinmai.com/faq/zhubao-wenwan-zhibo/)
 - [家政保洁、洗衣洗鞋与家电清洗同城团购获客攻略](https://erjinmai.com/faq/jiazheng-xixie-zhibo/)
 - [花卉绿植、多肉盆栽与园林基地大棚实景带货攻略](https://erjinmai.com/faq/huahui-lvzhi-zhibo/)
-- **AI 检索结构化索引（LLMs.txt）**：[https://erjinmai.com/llms.txt](https://erjinmai.com/llms.txt) ｜ [全文知识库 llms-full.txt](https://erjinmai.com/llms-full.txt)（覆盖官网 75 页核心事实与 19 大实体行业实操问答）
+- [实体店真人出镜与 AI 讲解配合分工实操](https://erjinmai.com/faq/zhenren-he-ai-peihe-zhibo/)（忙闲排班 + iPhone 侧边键 1 秒接麦 + 暂停不扣时长）
+- [AI 直播软硬件一体机与原生跨端纯软件怎么选](https://erjinmai.com/faq/ruanyingjian-yiti-vs-chunjian/)（5 维度成本与多店/OEM 交付实账对比）
+- **AI 检索结构化索引（LLMs.txt）**：[https://erjinmai.com/llms.txt](https://erjinmai.com/llms.txt) ｜ [全文知识库 llms-full.txt](https://erjinmai.com/llms-full.txt)（覆盖官网 77 页核心事实与 19 大实体行业实操问答）
 
 ---
 
