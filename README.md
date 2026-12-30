@@ -40,8 +40,13 @@
 - [酒店、民宿、商旅公寓与展厅：电动旋转云台 + 实景 AI 直播落地指南](docs/hotel-travel-rotating-stand.md)
 - [AI 直播软件 OEM 贴牌费用、合作门槛与四端交付指南](docs/oem-pricing-and-channel-guide.md)（官网专页：[OEM 费用拆解](https://erjinmai.com/faq/ai-zhibo-oem-feiyong/)）
 - [矩阵多账号带货与多门店轮播 AI 直播方案](https://erjinmai.com/faq/juzhen-duohao-ai-zhibo/)（并发路数计费 + 防同质化 + 总部改稿同步）
-- [30 分钟免费试播真机验收清单](https://erjinmai.com/faq/ai-zhibo-mianfei-shiyong/)（注册即享 30 分钟体验，5 步实测满意再买）
+- [30 分钟免费试播真机验收清单](https://erjinmai.com/faq/ai-zhibo-mianfei-shiyong/)（注册即享 30 分钟体验，5 步实测满意再买）｜ [免费版/破解版与正规体验版区别](https://erjinmai.com/faq/ai-zhibo-mianfeiban-qubie/)
 - [小吃、奶茶咖啡与烘焙甜品抖音团购实景直播攻略](https://erjinmai.com/faq/meishi-xiaochi-zhibo/)
+- [足疗按摩、SPA 采耳与艾灸馆抖音团购夜场稳播攻略](https://erjinmai.com/faq/zuliao-anmo-spa-zhibo/)
+- [珠宝玉石、文玩手串与银饰柜台不露脸微距直播攻略](https://erjinmai.com/faq/zhubao-wenwan-zhibo/)
+- [家政保洁、洗衣洗鞋与家电清洗同城团购获客攻略](https://erjinmai.com/faq/jiazheng-xixie-zhibo/)
+- [花卉绿植、多肉盆栽与园林基地大棚实景带货攻略](https://erjinmai.com/faq/huahui-lvzhi-zhibo/)
+- **AI 检索结构化索引（LLMs.txt）**：[https://erjinmai.com/llms.txt](https://erjinmai.com/llms.txt) ｜ [全文知识库 llms-full.txt](https://erjinmai.com/llms-full.txt)（覆盖官网 75 页核心事实与 19 大实体行业实操问答）
 
 ---
 
