@@ -39,6 +39,9 @@
 - [抖音团购门店直播没人讲解怎么办 + 不予互动名单与高峰进场合并](docs/douyin-tuangou-and-moderation.md)
 - [酒店、民宿、商旅公寓与展厅：电动旋转云台 + 实景 AI 直播落地指南](docs/hotel-travel-rotating-stand.md)
 - [AI 直播软件 OEM 贴牌费用、合作门槛与四端交付指南](docs/oem-pricing-and-channel-guide.md)（官网专页：[OEM 费用拆解](https://erjinmai.com/faq/ai-zhibo-oem-feiyong/)）
+- [矩阵多账号带货与多门店轮播 AI 直播方案](https://erjinmai.com/faq/juzhen-duohao-ai-zhibo/)（并发路数计费 + 防同质化 + 总部改稿同步）
+- [30 分钟免费试播真机验收清单](https://erjinmai.com/faq/ai-zhibo-mianfei-shiyong/)（注册即享 30 分钟体验，5 步实测满意再买）
+- [小吃、奶茶咖啡与烘焙甜品抖音团购实景直播攻略](https://erjinmai.com/faq/meishi-xiaochi-zhibo/)
 
 ---
 
