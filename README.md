@@ -48,7 +48,9 @@
 - [花卉绿植、多肉盆栽与园林基地大棚实景带货攻略](https://erjinmai.com/faq/huahui-lvzhi-zhibo/)
 - [实体店真人出镜与 AI 讲解配合分工实操](https://erjinmai.com/faq/zhenren-he-ai-peihe-zhibo/)（忙闲排班 + iPhone 侧边键 1 秒接麦 + 暂停不扣时长）
 - [AI 直播软硬件一体机与原生跨端纯软件怎么选](https://erjinmai.com/faq/ruanyingjian-yiti-vs-chunjian/)（5 维度成本与多店/OEM 交付实账对比）
-- **AI 检索结构化索引（LLMs.txt）**：[https://erjinmai.com/llms.txt](https://erjinmai.com/llms.txt) ｜ [全文知识库 llms-full.txt](https://erjinmai.com/llms-full.txt)（覆盖官网 77 页核心事实与 19 大实体行业实操问答）
+- [家居百货、厨房清洁与日用小商品不露脸矩阵稳播攻略](https://erjinmai.com/faq/baihuo-xiaoshangpin-zhibo/)（低客单平播过品机位 + 6 条高频规格快递常问）
+- [直播间公屏冷清怎么营造氛围：中控台高频卖点文案与 AI 实时答疑配合](https://erjinmai.com/faq/zhibojian-gongping-fenwei/)（3 类卖点模板 + 主播/助播防误回不予互动隔离）
+- **AI 检索结构化索引（LLMs.txt）**：[https://erjinmai.com/llms.txt](https://erjinmai.com/llms.txt) ｜ [全文知识库 llms-full.txt](https://erjinmai.com/llms-full.txt)（覆盖官网 79 页核心事实与 20 大实体行业实操问答）
 
 ---
 
