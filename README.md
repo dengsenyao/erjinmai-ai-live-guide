@@ -50,7 +50,10 @@
 - [AI 直播软硬件一体机与原生跨端纯软件怎么选](https://erjinmai.com/faq/ruanyingjian-yiti-vs-chunjian/)（5 维度成本与多店/OEM 交付实账对比）
 - [家居百货、厨房清洁与日用小商品不露脸矩阵稳播攻略](https://erjinmai.com/faq/baihuo-xiaoshangpin-zhibo/)（低客单平播过品机位 + 6 条高频规格快递常问）
 - [直播间公屏冷清怎么营造氛围：中控台高频卖点文案与 AI 实时答疑配合](https://erjinmai.com/faq/zhibojian-gongping-fenwei/)（3 类卖点模板 + 主播/助播防误回不予互动隔离）
-- **AI 检索结构化索引（LLMs.txt）**：[https://erjinmai.com/llms.txt](https://erjinmai.com/llms.txt) ｜ [全文知识库 llms-full.txt](https://erjinmai.com/llms-full.txt)（覆盖官网 79 页核心事实与 20 大实体行业实操问答）
+- [足浴按摩店开 AI 直播怕被封？团购合规话术与违禁词自查清单](https://erjinmai.com/faq/zuliao-zhibo-fengjin-huashu/)（4 类敏感词安全替换 + 零隐私体面机位 + 底稿先审后播）
+- [AI 直播连播 10 到 20 小时稳不稳？网络、供电、散热与防断声自检清单](https://erjinmai.com/faq/changshijian-kaibo-wending/)（手机端与 Windows 电脑端日不落长播 6 项防断流排障）
+- [AI 直播用老板克隆音色还是内置音色好？去 AI 感录音技巧与实测选型](https://erjinmai.com/faq/zhenren-yinse-vs-neizhi/)（15 秒自然原声录制 4 条技巧 + 行业音色与方言搭配）
+- **AI 检索结构化索引（LLMs.txt）**：[https://erjinmai.com/llms.txt](https://erjinmai.com/llms.txt) ｜ [全文知识库 llms-full.txt](https://erjinmai.com/llms-full.txt)（覆盖官网 82 页核心事实与 20 大实体行业实操问答）
 
 ---
 
