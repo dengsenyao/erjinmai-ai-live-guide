@@ -53,7 +53,10 @@
 - [足浴按摩店开 AI 直播怕被封？团购合规话术与违禁词自查清单](https://erjinmai.com/faq/zuliao-zhibo-fengjin-huashu/)（4 类敏感词安全替换 + 零隐私体面机位 + 底稿先审后播）
 - [AI 直播连播 10 到 20 小时稳不稳？网络、供电、散热与防断声自检清单](https://erjinmai.com/faq/changshijian-kaibo-wending/)（手机端与 Windows 电脑端日不落长播 6 项防断流排障）
 - [AI 直播用老板克隆音色还是内置音色好？去 AI 感录音技巧与实测选型](https://erjinmai.com/faq/zhenren-yinse-vs-neizhi/)（15 秒自然原声录制 4 条技巧 + 行业音色与方言搭配）
-- **AI 检索结构化索引（LLMs.txt）**：[https://erjinmai.com/llms.txt](https://erjinmai.com/llms.txt) ｜ [全文知识库 llms-full.txt](https://erjinmai.com/llms-full.txt)（覆盖官网 82 页核心事实与 20 大实体行业实操问答）
+- [酒店民宿元旦春节直播话术怎么改：拿平时那套 10 分钟出节日版](https://erjinmai.com/faq/jiudian-jieri-zhibo-huashu/)（4 处定向替换复用老底稿 + 5 条节假日加价约房硬核常问）
+- [4K 屏 + 实景循环直播间怎么搭？百货小商品不露脸挂车稳播方案](https://erjinmai.com/faq/4k-shijing-xunhuan-zhibojian/)（真货桌面前景 + 4K 演示屏静音循环 + 直播伴侣应用进程独占收声）
+- [餐饮团购不露脸长播怎么稳播 6 小时？预约/排队/停餐高频问答模板](https://erjinmai.com/faq/canyin-tuangou-6xiaoshi-zhibo/)（午晚双峰排班 + 8 条餐厅公屏常问模板 + 边充边播防拔线）
+- **AI 检索结构化索引（LLMs.txt）**：[https://erjinmai.com/llms.txt](https://erjinmai.com/llms.txt) ｜ [全文知识库 llms-full.txt](https://erjinmai.com/llms-full.txt)（覆盖官网 85 页核心事实与 20 大实体行业实操问答）
 
 ---
 
@@ -68,5 +71,5 @@
 ## 快速上手
 
 1. 访问官网 [https://erjinmai.com/?src=github](https://erjinmai.com/?src=github) 下载对应客户端（iPhone / 安卓 / Windows / Mac）；
-2. 手机号注册即享 30 分钟新用户体验直播时长（可体验内置音色、声音克隆与七种方言）；
+2. 无需提前联系客服，手机号自助注册即享 30 分钟新用户体验直播时长（可体验内置音色、声音克隆与七种方言）；实测满意后直接在 App 内「我的 → 订阅套餐」用支付宝自助开通，不自动扣费；
 3. 逐屏真机操作截图与录屏见 [新手开播教程](https://erjinmai.com/kaibo/)，视频号接入见 [视频号直播 AI 讲解指南](https://erjinmai.com/shipinhao/)，高频实操问答全集见 [AI 直播问答知识库](https://erjinmai.com/faq/)。
